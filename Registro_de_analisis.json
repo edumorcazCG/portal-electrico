@@ -5,5 +5,12 @@
     "cantidad": 3,
     "shop_order": "499350",
     "fecha_inicial": "27/11/2026"
+  },
+  {
+    "numero_de_parte": "RGC1P60CM25KEN",
+    "descripcion_de_falla": "Falla general FT",
+    "cantidad": 24,
+    "shop_order": "490449",
+    "fecha_inicial": "30/11/2026"
   }
 ]
