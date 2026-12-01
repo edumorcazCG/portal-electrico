@@ -12,5 +12,12 @@
     "cantidad": 6,
     "shop_order": "ioiuhih",
     "fecha_inicial": "1/12/2026"
+  },
+  {
+    "numero_de_parte": "CRGN-MAIN-V2",
+    "descripcion_de_falla": "Corto de soldadura",
+    "cantidad": 6,
+    "shop_order": "481013",
+    "fecha_inicial": "1/12/2026"
   }
 ]
