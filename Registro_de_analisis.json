@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "numero_de_parte": "RM1A60D50S333",
+    "descripcion_de_falla": "FT",
+    "cantidad": 1,
+    "shop_order": "493600",
+    "fecha_inicial": "1/12/2026"
+  }
+]
