@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC1P60CM25KEN",
+    "shop_order": "490449",
+    "descripcion_de_falla": "Falla general FT",
+    "analisis": "no se encontro falla",
+    "rework": "volver aprobar",
+    "status": "Cerrado",
+    "cantidad": 6,
+    "comentarios": "paso",
+    "causa_falla": "prueba funcional",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "30/11/2026",
+    "fecha_fin": "11/30/26 16:16:11",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC3A60D25KKE",
     "shop_order": "488165",
     "descripcion_de_falla": "Falla en prueba electrica",
