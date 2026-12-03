@@ -540,7 +540,7 @@
   {
     "numero_de_parte": "RGC1P60CM25KEN",
     "descripcion_de_falla": "Falla general FT",
-    "cantidad": 18,
+    "cantidad": 8,
     "shop_order": "490449",
     "fecha_inicial": "30/11/2026",
     "imagen": ""
@@ -551,6 +551,46 @@
     "cantidad": 3,
     "shop_order": "499350",
     "fecha_inicial": "27/11/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RSGD4012E0VD210S429",
+    "descripcion_de_falla": "falla elect",
+    "cantidad": 18,
+    "shop_order": "493928",
+    "fecha_inicial": "3/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RA2A23D40C",
+    "descripcion_de_falla": "FALLA ELECT",
+    "cantidad": 9,
+    "shop_order": "502284",
+    "fecha_inicial": "3/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RM1B48A50S408",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 21,
+    "shop_order": "496973",
+    "fecha_inicial": "3/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGC1P60C732-GEN",
+    "descripcion_de_falla": "FALLA ELEC",
+    "cantidad": 26,
+    "shop_order": "497863",
+    "fecha_inicial": "3/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "CRGN-MAIN-V2",
+    "descripcion_de_falla": "Corto de soldadura",
+    "cantidad": 6,
+    "shop_order": "481013",
+    "fecha_inicial": "1/12/2026",
     "imagen": ""
   }
 ]
