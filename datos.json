@@ -580,7 +580,7 @@
   {
     "numero_de_parte": "RGC1P60C732-GEN",
     "descripcion_de_falla": "FALLA ELEC",
-    "cantidad": 26,
+    "cantidad": 8,
     "shop_order": "497863",
     "fecha_inicial": "3/12/2026",
     "imagen": ""
@@ -591,6 +591,22 @@
     "cantidad": 6,
     "shop_order": "481013",
     "fecha_inicial": "1/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RA2A23D40C",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 22,
+    "shop_order": "502284",
+    "fecha_inicial": "7/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGC1P60CM32KEN",
+    "descripcion_de_falla": "Falla a prueba electrica",
+    "cantidad": 14,
+    "shop_order": "497857",
+    "fecha_inicial": "7/12/2026",
     "imagen": ""
   }
 ]
