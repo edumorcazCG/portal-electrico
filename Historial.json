@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC1P60C732-GEN",
+    "shop_order": "497863",
+    "descripcion_de_falla": "FALLA ELEC",
+    "analisis": "12 mal programadas y falta de soldadura y cortos",
+    "rework": "se programaron y se quitaron cortos",
+    "status": "Cerrado",
+    "cantidad": 18,
+    "comentarios": "",
+    "causa_falla": "varias",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "3/12/2026",
+    "fecha_fin": "12/08/26 11:15:23",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC1P60CM25KEN",
     "shop_order": "490449",
     "descripcion_de_falla": "Falla general FT",
