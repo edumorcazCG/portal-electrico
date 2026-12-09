@@ -5,5 +5,12 @@
     "cantidad": 19,
     "shop_order": "497865",
     "fecha_inicial": "9/12/2026"
+  },
+  {
+    "numero_de_parte": "RGS1A60CM92KEN",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 10,
+    "shop_order": "497867",
+    "fecha_inicial": "9/12/2026"
   }
 ]
