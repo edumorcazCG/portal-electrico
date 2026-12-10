@@ -40,5 +40,12 @@
     "cantidad": 1,
     "shop_order": "496336",
     "fecha_inicial": "10/12/2026"
+  },
+  {
+    "numero_de_parte": "RGC2A60D75GGEDF",
+    "descripcion_de_falla": "FT Step 7",
+    "cantidad": 10,
+    "shop_order": "499353",
+    "fecha_inicial": "10/12/2026"
   }
 ]
