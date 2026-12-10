@@ -1,5 +1,16 @@
 [
   {
+    "numero_de_parte": "RGC1P60CM32KEN",
+    "descripcion_de_falla": "Falla a prueba electrica",
+    "cantidad": 10,
+    "shop_order": "497857",
+    "fecha_inicial": "7/12/2026",
+    "imagen": "",
+    "causa_falla": "variadas",
+    "ubicacion_final": "produccion",
+    "fecha_fin": "12/10/26 15:53:25"
+  },
+  {
     "numero_de_parte": "RGC1P60C732-GEN",
     "shop_order": "497863",
     "descripcion_de_falla": "FALLA ELEC",
