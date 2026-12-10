@@ -12,5 +12,12 @@
     "cantidad": 10,
     "shop_order": "497867",
     "fecha_inicial": "9/12/2026"
+  },
+  {
+    "numero_de_parte": "RSGD4012E0VD210S429",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 22,
+    "shop_order": "493928",
+    "fecha_inicial": "10/12/2026"
   }
 ]
