@@ -1,14 +1,19 @@
 [
   {
     "numero_de_parte": "RGC1P60CM32KEN",
-    "descripcion_de_falla": "Falla a prueba electrica",
-    "cantidad": 10,
     "shop_order": "497857",
-    "fecha_inicial": "7/12/2026",
-    "imagen": "",
+    "descripcion_de_falla": "Falla a prueba electrica",
+    "analisis": "levantados.corto de soldadura y falta de firmware",
+    "rework": "se retrabajaron",
+    "status": "Cerrado",
+    "cantidad": 10,
+    "comentarios": "",
     "causa_falla": "variadas",
     "ubicacion_final": "produccion",
-    "fecha_fin": "12/10/26 15:53:25"
+    "fecha_inicial": "7/12/2026",
+    "fecha_fin": "12/10/26 15:53:25",
+    "imagen": "",
+    "evidencia": []
   },
   {
     "numero_de_parte": "RGC1P60C732-GEN",
