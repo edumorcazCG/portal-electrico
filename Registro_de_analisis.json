@@ -26,5 +26,12 @@
     "cantidad": 10,
     "shop_order": "499872",
     "fecha_inicial": "10/12/2026"
+  },
+  {
+    "numero_de_parte": "RGC1A60CM32KEN",
+    "descripcion_de_falla": "Falla de prueba electrica",
+    "cantidad": 4,
+    "shop_order": "497868",
+    "fecha_inicial": "10/12/2026"
   }
 ]
