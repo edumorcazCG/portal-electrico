@@ -618,14 +618,6 @@
     "imagen": ""
   },
   {
-    "numero_de_parte": "RSBS2332A2V12C10SM18",
-    "descripcion_de_falla": "Falla placa power",
-    "cantidad": 1,
-    "shop_order": "496336",
-    "fecha_inicial": "10/12/2026",
-    "imagen": ""
-  },
-  {
     "numero_de_parte": "RGC1A60CM32KEN",
     "descripcion_de_falla": "Falla de prueba electrica",
     "cantidad": 4,
