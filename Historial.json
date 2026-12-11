@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RSBS2332A2V12C10SM18",
+    "shop_order": "496336",
+    "descripcion_de_falla": "Falla placa power",
+    "analisis": "no se encontro falla",
+    "rework": "se retoco soldadura en relay 102",
+    "status": "Cerrado",
+    "cantidad": 1,
+    "comentarios": "",
+    "causa_falla": "R102",
+    "ubicacion_final": "PRODUCCION",
+    "fecha_inicial": "10/12/2026",
+    "fecha_fin": "12/11/26 07:56:58",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC1P60CM32KEN",
     "shop_order": "497857",
     "descripcion_de_falla": "Falla a prueba electrica",
