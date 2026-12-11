@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "numero_de_parte": "RGS1P60CM92GENHTS278",
+    "descripcion_de_falla": "Fallas FT",
+    "cantidad": 24,
+    "shop_order": "498986",
+    "fecha_inicial": "11/12/2026"
+  }
+]
