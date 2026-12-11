@@ -608,5 +608,61 @@
     "shop_order": "497857",
     "fecha_inicial": "7/12/2026",
     "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGC2A60D75GGEDF",
+    "descripcion_de_falla": "FT Step 7",
+    "cantidad": 10,
+    "shop_order": "499353",
+    "fecha_inicial": "10/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RSBS2332A2V12C10SM18",
+    "descripcion_de_falla": "Falla placa power",
+    "cantidad": 1,
+    "shop_order": "496336",
+    "fecha_inicial": "10/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGC1A60CM32KEN",
+    "descripcion_de_falla": "Falla de prueba electrica",
+    "cantidad": 4,
+    "shop_order": "497868",
+    "fecha_inicial": "10/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGC1A60CM25KEN",
+    "descripcion_de_falla": "Fallas generales FT",
+    "cantidad": 10,
+    "shop_order": "499872",
+    "fecha_inicial": "10/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RSGD4012E0VD210S429",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 22,
+    "shop_order": "493928",
+    "fecha_inicial": "10/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGS1A60CM92KEN",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 10,
+    "shop_order": "497867",
+    "fecha_inicial": "9/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGC1A60CM42GEN",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 19,
+    "shop_order": "497865",
+    "fecha_inicial": "9/12/2026",
+    "imagen": ""
   }
 ]
