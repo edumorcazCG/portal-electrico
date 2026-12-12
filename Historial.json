@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC2A60D75GGEDF",
+    "shop_order": "499353",
+    "descripcion_de_falla": "FT Step 7",
+    "analisis": "corto por soldadura,mal programadas,resistencia sin soldar",
+    "rework": "se quitaron cortos,se reprogramaron y se soldo resistencia",
+    "status": "Cerrado",
+    "cantidad": 10,
+    "comentarios": "",
+    "causa_falla": "varias en ft",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "10/12/2026",
+    "fecha_fin": "12/12/26 12:48:15",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RSBS2332A2V12C10SM18",
     "shop_order": "496336",
     "descripcion_de_falla": "Falla placa power",
