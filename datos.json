@@ -610,14 +610,6 @@
     "imagen": ""
   },
   {
-    "numero_de_parte": "RGC2A60D75GGEDF",
-    "descripcion_de_falla": "FT Step 7",
-    "cantidad": 10,
-    "shop_order": "499353",
-    "fecha_inicial": "10/12/2026",
-    "imagen": ""
-  },
-  {
     "numero_de_parte": "RGC1A60CM32KEN",
     "descripcion_de_falla": "Falla de prueba electrica",
     "cantidad": 4,
