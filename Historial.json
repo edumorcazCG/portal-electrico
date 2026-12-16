@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC1A60CM42GEN",
+    "shop_order": "497865",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "analisis": "se encontro varios defectos como cortos,levantados,insuficiencia",
+    "rework": "se retrabajo",
+    "status": "Cerrado",
+    "cantidad": 11,
+    "comentarios": "",
+    "causa_falla": "varias",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "9/12/2026",
+    "fecha_fin": "12/16/26 08:41:55",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC1A60CM25KEN",
     "shop_order": "499872",
     "descripcion_de_falla": "Fallas generales FT",
