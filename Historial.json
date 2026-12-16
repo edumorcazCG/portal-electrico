@@ -1,5 +1,37 @@
 [
   {
+    "numero_de_parte": "RGC1P60CM25KEN",
+    "shop_order": "490449",
+    "descripcion_de_falla": "FT",
+    "analisis": "mal programadas",
+    "rework": "se reprogramaron",
+    "status": "Cerrado",
+    "cantidad": 3,
+    "comentarios": "",
+    "causa_falla": "mal programadas",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "11/12/2026",
+    "fecha_fin": "12/16/26 14:28:00",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
+    "numero_de_parte": "RGC1P60CM25KEN",
+    "shop_order": "490449",
+    "descripcion_de_falla": "Falla general FT",
+    "analisis": "mal programadas",
+    "rework": "se reprogramaron",
+    "status": "Cerrado",
+    "cantidad": 8,
+    "comentarios": "",
+    "causa_falla": "mal programadas",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "30/11/2026",
+    "fecha_fin": "12/16/26 14:27:40",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC1A60CM42GEN",
     "shop_order": "497865",
     "descripcion_de_falla": "Falla en prueba electrica",
