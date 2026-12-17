@@ -54,5 +54,12 @@
     "cantidad": 30,
     "shop_order": "RGC3A60D20KKE",
     "fecha_inicial": "17/12/2026"
+  },
+  {
+    "numero_de_parte": "RA4850H12PCS",
+    "descripcion_de_falla": "Falla prueba electrica",
+    "cantidad": 5,
+    "shop_order": "473605",
+    "fecha_inicial": "17/12/2026"
   }
 ]
