@@ -40,5 +40,12 @@
     "cantidad": 4,
     "shop_order": "502939",
     "fecha_inicial": "17/12/2026"
+  },
+  {
+    "numero_de_parte": "RA2A23D40",
+    "descripcion_de_falla": "FUNCIONAL",
+    "cantidad": 13,
+    "shop_order": "502285",
+    "fecha_inicial": "17/12/2026"
   }
 ]
