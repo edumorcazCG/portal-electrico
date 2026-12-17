@@ -12,5 +12,12 @@
     "cantidad": 12,
     "shop_order": "502942",
     "fecha_inicial": "17/12/2026"
+  },
+  {
+    "numero_de_parte": "RM1A60D50S333",
+    "descripcion_de_falla": "FUNCIONAL",
+    "cantidad": 25,
+    "shop_order": "502934",
+    "fecha_inicial": "17/12/2026"
   }
 ]
