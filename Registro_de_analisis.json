@@ -19,5 +19,12 @@
     "cantidad": 25,
     "shop_order": "502934",
     "fecha_inicial": "17/12/2026"
+  },
+  {
+    "numero_de_parte": "RM1B48A50S405",
+    "descripcion_de_falla": "FUNCIONAL",
+    "cantidad": 40,
+    "shop_order": "496973",
+    "fecha_inicial": "17/12/2026"
   }
 ]
