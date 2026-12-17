@@ -26,5 +26,12 @@
     "cantidad": 40,
     "shop_order": "496973",
     "fecha_inicial": "17/12/2026"
+  },
+  {
+    "numero_de_parte": "RA2A48D40S378",
+    "descripcion_de_falla": "FUNCIONAL",
+    "cantidad": 22,
+    "shop_order": "502940",
+    "fecha_inicial": "17/12/2026"
   }
 ]
