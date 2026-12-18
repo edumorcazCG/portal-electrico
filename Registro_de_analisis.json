@@ -61,5 +61,12 @@
     "cantidad": 5,
     "shop_order": "473605",
     "fecha_inicial": "17/12/2026"
+  },
+  {
+    "numero_de_parte": "RA2A23D25",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 7,
+    "shop_order": "502942",
+    "fecha_inicial": "17/12/2026"
   }
 ]
