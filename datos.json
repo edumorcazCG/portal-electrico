@@ -656,5 +656,13 @@
     "shop_order": "498986",
     "fecha_inicial": "11/12/2026",
     "imagen": ""
+  },
+  {
+    "numero_de_parte": "499352",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 14,
+    "shop_order": "RGC3A60D20KKE",
+    "fecha_inicial": "17/12/2026",
+    "imagen": ""
   }
 ]
