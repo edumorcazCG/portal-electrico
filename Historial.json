@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGS1P60CM92GENHTS278",
+    "shop_order": "498986",
+    "descripcion_de_falla": "Fallas FT",
+    "analisis": "defecto por pobre soldadura",
+    "rework": "se retrabajo",
+    "status": "Cerrado",
+    "cantidad": 4,
+    "comentarios": "",
+    "causa_falla": "insuficiencia de soldadura",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "11/12/2026",
+    "fecha_fin": "12/18/26 16:01:31",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "499352",
     "shop_order": "RGC3A60D20KKE",
     "descripcion_de_falla": "Falla en prueba electrica",
