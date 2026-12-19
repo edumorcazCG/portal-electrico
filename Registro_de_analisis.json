@@ -68,5 +68,12 @@
     "cantidad": 6,
     "shop_order": "505466",
     "fecha_inicial": "18/12/2026"
+  },
+  {
+    "numero_de_parte": "RSBS2332A2V12C10SM18",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 1,
+    "shop_order": "496336",
+    "fecha_inicial": "18/12/2026"
   }
 ]
