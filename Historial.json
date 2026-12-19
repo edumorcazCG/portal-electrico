@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "499352",
+    "shop_order": "RGC3A60D20KKE",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "analisis": "pins sin soldar y mal ensamblados",
+    "rework": "se soldaron pin y se ensamblaron bien",
+    "status": "Cerrado",
+    "cantidad": 14,
+    "comentarios": "",
+    "causa_falla": "min operation",
+    "ubicacion_final": "production",
+    "fecha_inicial": "17/12/2026",
+    "fecha_fin": "12/19/26 11:41:00",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGS1P60CM92GENHTS278",
     "shop_order": "498986",
     "descripcion_de_falla": "Fallas FT",
