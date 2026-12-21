@@ -19,5 +19,12 @@
     "cantidad": 13,
     "shop_order": "5029642",
     "fecha_inicial": "21/12/2026"
+  },
+  {
+    "numero_de_parte": "RGC2A60D75GGEDF",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 26,
+    "shop_order": "499353",
+    "fecha_inicial": "21/12/2026"
   }
 ]
