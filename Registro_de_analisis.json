@@ -12,5 +12,12 @@
     "cantidad": 14,
     "shop_order": "499352",
     "fecha_inicial": "21/12/2026"
+  },
+  {
+    "numero_de_parte": "RA2A23D25",
+    "descripcion_de_falla": "FALLA ELECT",
+    "cantidad": 13,
+    "shop_order": "5029642",
+    "fecha_inicial": "21/12/2026"
   }
 ]
