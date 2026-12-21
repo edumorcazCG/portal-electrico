@@ -1,5 +1,37 @@
 [
   {
+    "numero_de_parte": "RSBS2332A2V12C10SM18",
+    "shop_order": "496336",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "analisis": "transistor dañado",
+    "rework": "se cambio transistor",
+    "status": "Cerrado",
+    "cantidad": 1,
+    "comentarios": "",
+    "causa_falla": "transistor dañado",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "18/12/2026",
+    "fecha_fin": "12/21/26 07:54:38",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
+    "numero_de_parte": "RSBS2332A2V12C10SM18",
+    "shop_order": "496336",
+    "descripcion_de_falla": "Fallas paso 8",
+    "analisis": "falla en calibracion de main relay",
+    "rework": "se cambio power module",
+    "status": "Cerrado",
+    "cantidad": 2,
+    "comentarios": "",
+    "causa_falla": "calibracion",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "17/12/2026",
+    "fecha_fin": "12/21/26 07:54:01",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "499352",
     "shop_order": "RGC3A60D20KKE",
     "descripcion_de_falla": "Falla en prueba electrica",
