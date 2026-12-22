@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC3A60D20KKE",
+    "shop_order": "499352",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "analisis": "mal ensambladas pcb control y power modulo l2-T2 equibocado",
+    "rework": "cambiar power module y ensamblar las unidades bien",
+    "status": "Cerrado",
+    "cantidad": 14,
+    "comentarios": "",
+    "causa_falla": "mal ensambladas",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "21/12/2026",
+    "fecha_fin": "12/22/26 12:36:01",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGS1P60CM92GENHTS278",
     "shop_order": "498986",
     "descripcion_de_falla": "Fallas FT",
