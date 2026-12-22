@@ -650,14 +650,6 @@
     "imagen": ""
   },
   {
-    "numero_de_parte": "RGS1P60CM92GENHTS278",
-    "descripcion_de_falla": "Fallas FT",
-    "cantidad": 20,
-    "shop_order": "498986",
-    "fecha_inicial": "11/12/2026",
-    "imagen": ""
-  },
-  {
     "numero_de_parte": "RGS1A60D92KEN",
     "descripcion_de_falla": "Falla en prueba electrica",
     "cantidad": 6,
@@ -727,6 +719,14 @@
     "cantidad": 12,
     "shop_order": "502942",
     "fecha_inicial": "17/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGS1P60CM92GENHTS278",
+    "descripcion_de_falla": "Fallas FT",
+    "cantidad": 17,
+    "shop_order": "498986",
+    "fecha_inicial": "21/12/2026",
     "imagen": ""
   }
 ]
