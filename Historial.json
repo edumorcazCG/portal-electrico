@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGS1P60CM92GENHTS278",
+    "shop_order": "498986",
+    "descripcion_de_falla": "Fallas FT",
+    "analisis": "se encontro varias conectores con poca soldadura, ic sin programar, resistencia bajas y power board con defectos de soldadura",
+    "rework": "se retrabajo",
+    "status": "Cerrado",
+    "cantidad": 20,
+    "comentarios": "",
+    "causa_falla": "varias",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "11/12/2026",
+    "fecha_fin": "12/21/26 15:44:45",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RSBS2332A2V12C10SM18",
     "shop_order": "496336",
     "descripcion_de_falla": "Falla en prueba electrica",
