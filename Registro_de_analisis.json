@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "numero_de_parte": "RGC3A60D20KKEP66",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 14,
+    "shop_order": "499351",
+    "fecha_inicial": "23/12/2026"
+  }
+]
