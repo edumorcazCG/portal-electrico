@@ -650,14 +650,6 @@
     "imagen": ""
   },
   {
-    "numero_de_parte": "RGS1A60D92KEN",
-    "descripcion_de_falla": "Falla en prueba electrica",
-    "cantidad": 6,
-    "shop_order": "505466",
-    "fecha_inicial": "18/12/2026",
-    "imagen": ""
-  },
-  {
     "numero_de_parte": "RA2A23D25",
     "descripcion_de_falla": "Falla en prueba electrica",
     "cantidad": 7,
