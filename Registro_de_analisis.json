@@ -12,5 +12,12 @@
     "cantidad": 35,
     "shop_order": "502942",
     "fecha_inicial": "23/12/2026"
+  },
+  {
+    "numero_de_parte": "RGC3A60D20KKEP66",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 16,
+    "shop_order": "499351",
+    "fecha_inicial": "28/12/2026"
   }
 ]
