@@ -1,5 +1,37 @@
 [
   {
+    "numero_de_parte": "RGC3A60D20KKEP66",
+    "shop_order": "499351",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "analisis": "no estaban programadas y sin soldar pins",
+    "rework": "se programaron y se soldaron pins",
+    "status": "Cerrado",
+    "cantidad": 14,
+    "comentarios": "",
+    "causa_falla": "faltaban programar y sin soldar pins",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "23/12/2026",
+    "fecha_fin": "12/29/26 07:27:24",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
+    "numero_de_parte": "RGC3A60D20KKEP66",
+    "shop_order": "499351",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "analisis": "no estaban programadas y sin soldar pins",
+    "rework": "se reprogramaron y se soldaron pins",
+    "status": "Cerrado",
+    "cantidad": 16,
+    "comentarios": "",
+    "causa_falla": "faltaba programar y pins sin soldar",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "28/12/2026",
+    "fecha_fin": "12/29/26 07:26:59",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC2A60D75GGEDF",
     "shop_order": "499353",
     "descripcion_de_falla": "Falla en prueba electrica",
