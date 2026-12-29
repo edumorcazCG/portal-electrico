@@ -5,5 +5,12 @@
     "cantidad": 5,
     "shop_order": "502942",
     "fecha_inicial": "29/12/2026"
+  },
+  {
+    "numero_de_parte": "RGC1P48AA30E",
+    "descripcion_de_falla": "FALLA EN PRUEBA ELECTRICA",
+    "cantidad": 4,
+    "shop_order": "488171",
+    "fecha_inicial": "29/12/2026"
   }
 ]
