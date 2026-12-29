@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC1P48AA30E",
+    "shop_order": "488171",
+    "descripcion_de_falla": "FALLA EN PRUEBA ELECTRICA",
+    "analisis": "no prendia led mal programadas",
+    "rework": "se programaron",
+    "status": "Cerrado",
+    "cantidad": 4,
+    "comentarios": "",
+    "causa_falla": "no prendia led",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "29/12/2026",
+    "fecha_fin": "12/29/26 13:11:33",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC3A60D20KKEP66",
     "shop_order": "499351",
     "descripcion_de_falla": "Falla en prueba electrica",
