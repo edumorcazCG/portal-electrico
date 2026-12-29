@@ -736,5 +736,13 @@
     "shop_order": "502702",
     "fecha_inicial": "22/12/2026",
     "imagen": ""
+  },
+  {
+    "numero_de_parte": "RA2A23D25",
+    "descripcion_de_falla": "FALLA ELECTRICA",
+    "cantidad": 35,
+    "shop_order": "502942",
+    "fecha_inicial": "23/12/2026",
+    "imagen": ""
   }
 ]
