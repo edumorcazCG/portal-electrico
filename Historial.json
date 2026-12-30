@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC1P60CM32KEN",
+    "shop_order": "497857",
+    "descripcion_de_falla": "Falla a prueba electrica",
+    "analisis": "fallo power modulo y regulador de voltaje",
+    "rework": "se cambiaron",
+    "status": "Cerrado",
+    "cantidad": 4,
+    "comentarios": "",
+    "causa_falla": "power y regulador",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "7/12/2026",
+    "fecha_fin": "12/29/26 16:49:39",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC1P60C732-GEN",
     "shop_order": "497863",
     "descripcion_de_falla": "FALLA ELEC",
