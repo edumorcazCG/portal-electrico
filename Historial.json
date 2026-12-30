@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RSGD4012E0VD210S429",
+    "shop_order": "493928",
+    "descripcion_de_falla": "falla elect",
+    "analisis": "mal soldadas pcb",
+    "rework": "se resoldaron",
+    "status": "Cerrado",
+    "cantidad": 7,
+    "comentarios": "",
+    "causa_falla": "mal soldadas",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "3/12/2026",
+    "fecha_fin": "12/30/26 11:04:12",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGS1A60CM92KEN",
     "shop_order": "497867",
     "descripcion_de_falla": "Falla en prueba electrica",
