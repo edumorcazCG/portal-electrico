@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC1A60CM25KEN",
+    "shop_order": "499872",
+    "descripcion_de_falla": "Fallas generales FT",
+    "analisis": "se encontro componentes levantados y regulador de voltaje malo",
+    "rework": "se retrabajo componentes",
+    "status": "Cerrado",
+    "cantidad": 3,
+    "comentarios": "",
+    "causa_falla": "cmponente levantado y regulador malo",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "10/12/2026",
+    "fecha_fin": "12/29/26 18:01:23",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC1P60CM32KEN",
     "shop_order": "497857",
     "descripcion_de_falla": "Falla a prueba electrica",
