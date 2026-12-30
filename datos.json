@@ -604,7 +604,7 @@
   {
     "numero_de_parte": "RGS1A60CM92KEN",
     "descripcion_de_falla": "Falla en prueba electrica",
-    "cantidad": 10,
+    "cantidad": 4,
     "shop_order": "497867",
     "fecha_inicial": "9/12/2026",
     "imagen": ""
@@ -615,14 +615,6 @@
     "cantidad": 8,
     "shop_order": "497865",
     "fecha_inicial": "9/12/2026",
-    "imagen": ""
-  },
-  {
-    "numero_de_parte": "RGC1P60CM25KEN",
-    "descripcion_de_falla": "FT",
-    "cantidad": 2,
-    "shop_order": "490449",
-    "fecha_inicial": "11/12/2026",
     "imagen": ""
   },
   {
@@ -692,7 +684,7 @@
   {
     "numero_de_parte": "RGS1P60CM92GENHTS278",
     "descripcion_de_falla": "Fallas FT",
-    "cantidad": 17,
+    "cantidad": 5,
     "shop_order": "498986",
     "fecha_inicial": "21/12/2026",
     "imagen": ""
