@@ -570,14 +570,6 @@
     "imagen": ""
   },
   {
-    "numero_de_parte": "RGC1P60C732-GEN",
-    "descripcion_de_falla": "FALLA ELEC",
-    "cantidad": 2,
-    "shop_order": "497863",
-    "fecha_inicial": "3/12/2026",
-    "imagen": ""
-  },
-  {
     "numero_de_parte": "CRGN-MAIN-V2",
     "descripcion_de_falla": "Corto de soldadura",
     "cantidad": 6,
