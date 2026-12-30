@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC1P60C732-GEN",
+    "shop_order": "497863",
+    "descripcion_de_falla": "FALLA ELEC",
+    "analisis": "fallo power modulo",
+    "rework": "se cambiaron",
+    "status": "Cerrado",
+    "cantidad": 2,
+    "comentarios": "",
+    "causa_falla": "power",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "3/12/2026",
+    "fecha_fin": "12/29/26 16:46:02",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RGC1P48AA30E",
     "shop_order": "488171",
     "descripcion_de_falla": "FALLA EN PRUEBA ELECTRICA",
