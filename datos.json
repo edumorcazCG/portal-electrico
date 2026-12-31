@@ -728,5 +728,29 @@
     "shop_order": "502942",
     "fecha_inicial": "29/12/2026",
     "imagen": ""
+  },
+  {
+    "numero_de_parte": "RM1A23D25",
+    "shop_order": "509342",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 23,
+    "fecha_inicial": "31/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGC3A60D20KKEP66",
+    "descripcion_de_falla": "Falla en prueba electrica",
+    "cantidad": 15,
+    "shop_order": "509225",
+    "fecha_inicial": "30/12/2026",
+    "imagen": ""
+  },
+  {
+    "numero_de_parte": "RGC1P23AA12E",
+    "descripcion_de_falla": "Falla de prueba electrica",
+    "cantidad": 1,
+    "shop_order": "495000",
+    "fecha_inicial": "29/12/2026",
+    "imagen": ""
   }
 ]
