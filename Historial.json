@@ -1,5 +1,21 @@
 [
   {
+    "numero_de_parte": "RGC1P23AA12E",
+    "shop_order": "495000",
+    "descripcion_de_falla": "Falla de prueba electrica",
+    "analisis": "faltaba una resistencia y capacitor quebrado",
+    "rework": "se cambio pcb no havia partes",
+    "status": "Cerrado",
+    "cantidad": 1,
+    "comentarios": "",
+    "causa_falla": "led test jig",
+    "ubicacion_final": "produccion",
+    "fecha_inicial": "29/12/2026",
+    "fecha_fin": "12/31/26 10:40:21",
+    "imagen": "",
+    "evidencia": []
+  },
+  {
     "numero_de_parte": "RSGD4012E0VD210S429",
     "shop_order": "493928",
     "descripcion_de_falla": "falla elect",
