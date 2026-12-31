@@ -744,13 +744,5 @@
     "shop_order": "509225",
     "fecha_inicial": "30/12/2026",
     "imagen": ""
-  },
-  {
-    "numero_de_parte": "RGC1P23AA12E",
-    "descripcion_de_falla": "Falla de prueba electrica",
-    "cantidad": 1,
-    "shop_order": "495000",
-    "fecha_inicial": "29/12/2026",
-    "imagen": ""
   }
 ]
